@@ -1,0 +1,15 @@
+# Virtual env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# PyInstaller
+dist/
+build/
+
+# Logs
+*.log

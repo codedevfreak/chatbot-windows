@@ -1,0 +1,9 @@
+# Chatbot-windows
+
+Chatbot sederhana (Python) — cara run:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\activate
+pip install -r requirements.txt
+python -m src.main

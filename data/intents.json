@@ -1,0 +1,7 @@
+{
+  "intents": [
+    {"tag": "greeting", "patterns": ["hi","halo","hai"], "responses": ["Halo! Ada yang bisa saya bantu?"]},
+    {"tag": "goodbye", "patterns": ["bye","sampai jumpa"], "responses": ["Sampai jumpa!"]},
+    {"tag": "thanks", "patterns": ["terima kasih","makasih"], "responses": ["Sama-sama!"]}
+  ]
+}
